@@ -6,3 +6,7 @@ See the [README file][] and the [home page][] for more information about libvm68
 
 [README file]: https://github.com/vx68k/libvm68k/blob/master/README
 [home page]: https://www.vx68k.org/vx68k/libvm68k
+
+# Requirements
+
+  - C++ compiler that supports the C++14 standard.
