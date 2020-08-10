@@ -11,4 +11,4 @@ This work is still in progress.
 
 # Requirements
 
-  - C++ compiler that supports the C++14 standard.
+  - A C/C++ compiler that supports the C++14 standard.
