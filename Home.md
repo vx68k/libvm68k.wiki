@@ -14,3 +14,7 @@ This work is still in progress.
   - A C/C++ compiler that supports the C++14 standard.
 
     Continuously test-built with g++ on Ubuntu 18.04 and clang++ on macOS Catalina.
+
+# Goals
+
+  - To provide efficient and clean emulator components of the M68000-family ISA, implemented in C++.
