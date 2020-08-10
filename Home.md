@@ -12,3 +12,5 @@ This work is still in progress.
 # Requirements
 
   - A C/C++ compiler that supports the C++14 standard.
+
+    Continuously test-built on Ubuntu 18.04 and macOS Catalina.
