@@ -13,4 +13,4 @@ This work is still in progress.
 
   - A C/C++ compiler that supports the C++14 standard.
 
-    Continuously test-built on Ubuntu 18.04 (with g++) and macOS Catalina (with clang++).
+    Continuously test-built with g++ on Ubuntu 18.04 and clang++ on macOS Catalina.
