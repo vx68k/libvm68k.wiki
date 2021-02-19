@@ -8,6 +8,7 @@ See the [README file][] and the [home page][] for more information about the lib
 This work is still in progress.
 
 [![(Build status)](https://dev.azure.com/kazssym/Virtual%20X68000/_apis/build/status/vx68k.libvm68k?branchName=master)](https://dev.azure.com/kazssym/Virtual%20X68000/_build/latest?definitionId=1&branchName=master)
+[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=vx68k_libvm68k&metric=alert_status)](https://sonarcloud.io/dashboard?id=vx68k_libvm68k)
 
 # Requirements
 
